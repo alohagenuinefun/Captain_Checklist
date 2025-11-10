@@ -1,0 +1,201 @@
+================================================================================
+WAYMAKER MARINE - DIGITAL PREFLIGHT CHECKLIST
+================================================================================
+
+VESSEL INFORMATION
+--------------------------------------------------------------------------------
+Vessel Name: Waymaker Prototype 1
+Vessel Serial Number: WM-2024-001
+Captain Name: John Smith
+Captain License #: 12345678
+Number of Passengers: 4
+Departure Time: 2025-10-23 08:00
+
+FLOAT PLAN
+--------------------------------------------------------------------------------
+Destination: Marina Bay to Catalina Island
+Expected Return: 2025-10-23 18:00
+Route/Notes: Departing Marina Bay at 08:00, heading southwest to Catalina Island.
+Expected travel time 2 hours each way. Will monitor weather conditions.
+Return by 18:00. Emergency contact: Jane Smith (555-1234).
+
+CHECKLIST ITEMS
+--------------------------------------------------------------------------------
+
+Documentation & Compliance
+----------------------------------------
+  [✓] Certificate of Documentation or State Registration current and aboard
+  [✓] Captain's License/Certification valid and present
+  [✓] Vessel Insurance current and documentation aboard
+  [✓] Passenger Manifest completed (if carrying passengers)
+  [✓] Float Plan filed with appropriate party
+  [✓] Weather Forecast reviewed and documented
+
+USCG Life Saving Equipment
+----------------------------------------
+  [✓] PFDs (Life Jackets) - USCG approved for each person
+  [✓] PFD Condition - No rips, tears, or waterlogging
+  [✓] Throwable Device - Type IV USCG approved readily accessible
+  [✓] Life Raft inspected and current (if offshore)
+
+Fire Safety
+----------------------------------------
+  [✓] Fire Extinguishers - USCG approved, mounted, and charged
+  [✓] Fire Extinguisher Inspection Tags current
+  [✓] Fire Extinguisher Accessibility - unobstructed
+  [✓] Engine Room Fire Suppression tested (if equipped)
+
+Visual Distress Signals
+----------------------------------------
+  [✓] Daytime Signals - 3 orange smoke signals or flag
+  [✓] Nighttime Signals - 3 red flares
+  [✓] VDS Expiration Dates checked and current
+  [✓] VDS Storage - dry and accessible
+
+Sound & Navigation Devices
+----------------------------------------
+  [✓] Horn/Whistle - operational and audible
+  [✓] Navigation Lights - all operational (red, green, white, stern)
+  [✓] Anchor Light - operational
+  [✓] Navigation Light Spare Bulbs aboard
+
+Communication Equipment
+----------------------------------------
+  [✓] VHF Marine Radio - operational, channel 16 monitored
+  [✓] EPIRB - registered and operational
+  [✓] Cell Phone - charged with waterproof case
+  [✓] Backup Communication Device available
+
+Navigation & Charts
+----------------------------------------
+  [✓] GPS/Chart Plotter - operational with current charts
+  [✓] Compass - operational and deviation card current
+  [✓] Backup Navigation - paper charts for operating area
+  [✓] Depth Sounder - operational and calibrated
+  [✓] Radar operational (if equipped)
+  [✓] AIS operational and transmitting (if equipped)
+
+Hull & Structural Integrity
+----------------------------------------
+  [✓] Hull Condition - no cracks, damage, or delamination
+  [✓] Through-Hull Fittings - secure, no leaks
+  [✓] Bilge - dry or minimal water, no oil/fuel smell
+  [✓] Bilge Pump - operational (manual and automatic)
+  [✓] High Water Alarm - tested and operational
+  [✓] Hatches & Ports - secure, gaskets intact, no leaks
+
+Hydrofoil System
+----------------------------------------
+  [✓] Foil Surfaces - inspected for damage, cracks, or corrosion
+  [✓] Foil Leading Edges - smooth, no nicks or deformation
+  [✓] Foil Trailing Edges - intact and undamaged
+  [✓] Foil Attachment Points - secure, no play or looseness
+  [✓] Foil Struts - inspected for cracks or stress fractures
+  [✓] Hydraulic/Mechanical Foil Controls - operational, no leaks
+  [✓] Foil Position Sensors - calibrated and operational
+  [✓] Foil Retraction System - tested (if applicable)
+
+Propulsion System - Engine
+----------------------------------------
+  [✓] Engine Oil Level - checked and topped off
+  [✓] Engine Coolant Level - checked and topped off
+  [✓] Transmission Fluid - level checked
+  [✓] Fuel Level - adequate for voyage + reserve
+  [✓] Fuel Quality - no water or contamination
+  [✓] Fuel Lines - inspected for leaks or cracks
+  [✓] Engine Belts - tension and condition checked
+  [✓] Engine Hoses - no cracks, leaks, or soft spots
+  [✓] Battery Connections - clean and tight
+  [✓] Battery Charge - adequate voltage
+
+Engine Start & Operation
+----------------------------------------
+  [✓] Engine Compartment Ventilation - blowers run 4+ minutes
+  [✓] Engine Start - smooth start, no unusual sounds
+  [✓] Engine Idle - smooth and stable
+  [✓] Oil Pressure - normal range immediately after start
+  [✓] Engine Temperature - normal operating range
+  [✓] Charging System - alternator charging properly
+  [✓] Engine Alarms - all systems normal, no warning lights
+  [✓] Throttle Response - smooth and responsive
+  [✓] Transmission Engagement - smooth forward and reverse
+
+Propulsion Components
+----------------------------------------
+  [✓] Propeller - no damage, secure mounting
+  [✓] Shaft/Coupling - no excessive play or vibration
+  [✓] Rudder - full range of motion, no binding
+  [✓] Steering System - responsive, no excessive play
+  [✓] Trim Tabs operational (if equipped)
+
+Electrical Systems
+----------------------------------------
+  [✓] Main Battery Switch - operational
+  [✓] Circuit Breakers/Fuses - all in good condition
+  [✓] Wiring - no exposed or damaged wires
+  [✓] Electrical Panel - all gauges operational
+  [✓] Shore Power Disconnect - disconnected before departure
+
+Emergency Equipment
+----------------------------------------
+  [✓] First Aid Kit - stocked and current
+  [✓] Emergency Toolkit - basic tools aboard
+  [✓] Spare Parts Kit - critical spares available
+  [✓] Flashlights - operational with spare batteries
+  [✓] Emergency Drinking Water - adequate supply
+  [✓] Boat Hook - aboard and accessible
+  [✓] Soft Wooden Plugs - various sizes for hull breaches
+  [✓] Manual Bilge Pump - operational
+
+Weather & Environmental
+----------------------------------------
+  [✓] Current Weather - acceptable for vessel capabilities
+  [✓] Wind Speed - within safe operating limits
+  [✓] Wave Height - within safe operating limits
+  [✓] Visibility - adequate for safe navigation
+  [✓] Tide & Current - checked and noted
+  [✓] Storm Forecast - no severe weather expected
+
+Hydrofoil-Specific Pre-Flight
+----------------------------------------
+  [✓] Foil Control System - hydraulic pressure normal
+  [✓] Foil Angle Indicators - calibrated and zeroed
+  [✓] Automatic Foil Control - tested (if equipped)
+  [✓] Manual Override - tested and functional
+  [✓] Ride Control Computer - operational, no error codes
+  [✓] Takeoff Speed - confirmed for current load
+  [✓] Weight Distribution - passengers/cargo properly distributed
+  [✓] Center of Gravity - within acceptable range
+  [✓] Maximum Wave Height for Foiling - conditions within limits
+  [✓] Minimum Depth for Foiling - route checked for clearance
+
+Final Checks
+----------------------------------------
+  [✓] All Passengers Accounted For - count verified
+  [✓] All Gear Secured - no loose items on deck
+  [✓] Dock Lines Ready - prepared for cast off
+  [✓] Engine Room Checked - no leaks, unusual sounds, or smells
+  [✓] Bilge Final Check - dry or minimal water
+  [✓] All Hatches Secured - confirmed closed
+  [✓] Swim Platform Clear - no personnel or obstructions
+  [✓] VHF Radio Check - communication verified
+
+================================================================================
+COMPLETION STATUS: 112/112 items checked (100.0%)
+================================================================================
+
+ADDITIONAL NOTES / ISSUES
+--------------------------------------------------------------------------------
+All systems nominal. Weather conditions excellent with 5-10 knot winds from
+the west. Sea state calm with 1-2 foot swells. Vessel is in excellent
+condition and ready for departure.
+
+CAPTAIN'S DECLARATION
+--------------------------------------------------------------------------------
+I, John Smith, certify that I have completed this
+pre-departure checklist and that the vessel is seaworthy and ready
+for safe operation.
+
+Date/Time: 2025-10-23 07:45:00
+
+================================================================================

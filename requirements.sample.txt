@@ -1,0 +1,24 @@
+# Waymaker Marine Digital Preflight Checklist
+# Python Package Requirements
+
+# Core GUI Framework (usually included with Python)
+# tkinter - Built-in with Python 3.x
+
+# Standard Library Dependencies (included with Python)
+# smtplib - Email sending
+# json - JSON handling
+# datetime - Date/time operations
+# pathlib - File path operations
+# os - Operating system interface
+
+# No additional pip packages required for basic functionality
+# All dependencies are part of Python's standard library
+
+# Optional: For enhanced email security
+# keyring>=23.0.0  # For secure password storage
+# cryptography>=3.0.0  # For enhanced email encryption
+
+# Development Dependencies (optional)
+# pytest>=6.0.0  # For testing
+# black>=22.0.0  # For code formatting
+# flake8>=4.0.0  # For code linting

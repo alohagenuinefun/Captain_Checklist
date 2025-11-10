@@ -1,0 +1,17 @@
+# Waymaker Marine - Digital Preflight Checklist Application
+# Python Requirements
+
+# Core dependencies (Python 3.8+)
+# tkinter is included with Python standard library
+
+# No additional packages required for basic functionality
+# All dependencies use Python standard library:
+# - tkinter (GUI)
+# - smtplib (Email)
+# - json (Configuration)
+# - datetime (Timestamps)
+# - pathlib (File handling)
+
+# Optional: For enhanced features
+# pillow>=10.0.0  # If you want to add logo/images to the GUI
+# python-dotenv>=1.0.0  # For environment variable management

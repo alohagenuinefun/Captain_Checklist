@@ -1,0 +1,11 @@
+{
+  "admin_email": "admin@waymakerboats.com",
+  "smtp_server": "smtp.gmail.com",
+  "smtp_port": 587,
+  "smtp_username": "your_email@gmail.com",
+  "smtp_password": "your_app_password",
+  "company_name": "Waymaker Marine",
+  "app_version": "1.0.0",
+  "backup_directory": "./completed_checklists",
+  "draft_directory": "./drafts"
+}
